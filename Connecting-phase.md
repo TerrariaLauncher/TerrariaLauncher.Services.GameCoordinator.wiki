@@ -1,4 +1,4 @@
-"Connecting phase" occurs when the Terraria client connects to the server. On server and client have fields to save state of the phase.
+"Connecting phase" occurs when a client connects to a server. On server and client have fields to save state of the phase.
 
 `Netplay.Clients[this.whoAmI].State` used to store remote client connection state (this state is stored on server, not client itself), used to control send and receive packet with proper op-code at proper time. It maybe set with following values:
 * `0`, newly created connection.
